@@ -1,0 +1,23 @@
+# System
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Node / Composer (non committare dipendenze)
+node_modules/
+vendor/
+
+# Environment / config / credenziali
+.env
+db_connection.php
+config.php
+/config/
+*.env.php
+
+# Build / temporary
+/public/build/
+*.log
+*.sql

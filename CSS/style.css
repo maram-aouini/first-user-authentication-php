@@ -1,0 +1,209 @@
+
+/* variabili */
+
+
+:root{
+    --navbar-bgc: #27d352;
+    --paragraph-color: #083613;
+    --title-color: #0a7941;
+    --link-color: #027712;
+    --body-bgc: #e5fde7;
+}
+
+
+/* main */
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+
+html, body{
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding-top: 80px;
+    background-color: var(--body-bgc) !important;
+}
+
+
+footer{
+    background-color: var(--navbar-bgc);
+    color: white;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    height: 100px;
+}
+
+
+
+
+
+
+
+
+/* navbar */
+
+.navbar{
+    display: flex;
+    justify-content: center;
+    background-color: var(--navbar-bgc);
+    height: 80px;
+}
+
+.nav-link{ 
+    color: white !important;
+    font-weight: bold !important;
+}
+
+
+.navbar-auth{
+    position: fixed;
+    right: 0;
+    margin-right: 20px !important;
+}
+
+#navbar-links{
+    margin: auto;
+}
+
+.nav-item{
+    margin-right: 10px;
+    padding: 1px !important;
+}
+
+#navbar-button{
+    color: white !important;
+}
+
+a{
+    text-decoration: none !important;
+}
+
+
+.dropdown-menu-end-fixed {
+    right: 0;
+    left: auto !important;
+    transform: translateX(-1%);
+}
+
+
+
+
+
+.container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 20px auto;
+    padding-bottom: 40px; /* Spazio visivo prima del footer */
+}
+
+
+
+
+
+
+#form-div{
+    width: 400px;
+}
+
+#register-button{
+    margin: auto;
+    padding:8px;
+}
+
+
+#ty-card-success{
+    margin: 100px auto;
+    align-items: normal;
+    text-align: left;
+    display: flex;
+}
+
+
+.homepage-title{
+    margin-top: 80px;
+    font-size: 48px;
+    font-weight: bold;
+    color: var(--title-color);
+    text-align: center;
+}
+
+.welcome-message{
+    margin: 20px;
+    font-size: 24px;
+}
+
+.welcome-p{
+    font-size: 16px;
+    font-weight: normal bold;
+    line-height: 1.5;
+    color: var(--paragraph-color);
+    margin: 20px;
+    text-align: center;
+}
+
+.my-carousel{
+    width: 1000px !important;
+    margin: auto;
+    padding: 20px;
+}
+
+.news{
+    margin: 20px;
+    font-size: 36px;
+    font-weight: bold;
+    color: var(--title-color);
+    text-align: center;
+}
+
+#news-btn{
+    width: 400px;
+    margin: 20px auto;
+}
+
+#link-general{
+    color: var(--link-color) !important;
+    font-size: 18px;
+    text-align: center;
+    margin: 20px;
+}
+
+#contact-form{
+    margin: 100px auto;
+    width: 800px;
+}
+
+
+#news-holder{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: max-content;
+}
+
+.card{
+    margin: 20px;
+    height: 300px !important;
+    padding: 10px;
+}
